@@ -1,8 +1,20 @@
-
-node_modules/
-vendor/
+# Environment
 .env
-dist/
-build/
-storage/logs/
-bootstrap/cache/
+
+# Laravel
+backend/vendor/
+backend/storage/logs/*
+backend/bootstrap/cache/*
+backend/.phpunit.result.cache
+
+# React
+frontend/node_modules/
+frontend/dist/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
